@@ -1,0 +1,15 @@
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\bin\Debug\net10.0\asignacion_asientos.exe
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\bin\Debug\net10.0\asignacion_asientos.deps.json
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\bin\Debug\net10.0\asignacion_asientos.runtimeconfig.json
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\bin\Debug\net10.0\asignacion_asientos.dll
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\bin\Debug\net10.0\asignacion_asientos.pdb
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.AssemblyInfoInputs.cache
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.AssemblyInfo.cs
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.csproj.CoreCompileInputs.cache
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.sourcelink.json
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.dll
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\refint\asignacion_asientos.dll
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.pdb
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\asignacion_asientos.genruntimeconfig.cache
+C:\Users\Anderson M\OneDrive\Documents\UEA\ESDA\CODIGOS\asignacion_asientos\obj\Debug\net10.0\ref\asignacion_asientos.dll
